@@ -1,35 +1,36 @@
-NPC MoTo Model Licence, version 1.0
-Copyright (c) 2026 Castellan Software. All rights reserved, except as this licence grants.
+Model License of NPCs with a Mind of Their Own, version 1.1
+Copyright (c) 2026 Jeremy Collier (Castellan Software). All rights reserved, except as this license grants.
 
-This licence covers NPC MoTo's language models: the model files Castellan Software publishes for NPC MoTo, in any
-format, size or quantization (the "Model"). NPC MoTo is Castellan Software's plugin for game characters ("NPC MoTo").
+This license covers the language models of NPCs with a Mind of Their Own: the model files Castellan Software publishes for
+it, in any format, size or quantization (the "Model"). NPCs with a Mind of Their Own is Castellan Software's plugin for
+game characters (the "Package").
 
 1. Who may use the Model
-   You may use the Model if you hold a licence to NPC MoTo, bought from the Unity Asset Store, Fab, or another store
+   You may use the Model if you hold a license to the Package, bought from the Unity Asset Store, Fab, or another store
    that Castellan Software sells it through.
 
 2. What you may do
-   a. Download the Model and use it to make, test and run games, apps and other interactive works that use NPC MoTo
+   a. Download the Model and use it to make, test and run games, apps and other interactive works that use the Package
       (your "Product").
    b. Distribute the Model, unchanged, as part of your Product, including for sale, to people who get your Product.
-   c. Change the Model (for example, fine-tune or convert it) for use with NPC MoTo in your Product, and distribute the
+   c. Change the Model (for example, fine-tune or convert it) for use with the Package in your Product, and distribute the
       changed Model as part of your Product under these same terms.
    People who get your Product may use the Model only as part of your Product.
 
 3. What you may not do
-   a. Use the Model, or anything made from it, other than with NPC MoTo.
+   a. Use the Model, or anything made from it, other than with the Package.
    b. Distribute the Model on its own, or in or with a tool, asset, plugin, library, SDK, service or template for other
       developers, whether or not you change it.
-   c. Use the Model, or its outputs, to train, fine-tune, distil or improve another model, except as 2.c allows.
-   d. Remove or change the copyright, licence or attribution notices that come with the Model.
+   c. Use the Model, or its outputs, to train, fine-tune, distill or improve another model, except as 2.c allows.
+   d. Remove or change the copyright, license or attribution notices that come with the Model.
 
 4. Qwen
    The Model is fine-tuned from Qwen models by the Qwen team, Alibaba Cloud, which are licensed under the Apache
-   License, Version 2.0. Those parts remain under that licence, whose text comes with the Model
+   License, Version 2.0. Those parts remain under that license, whose text comes with the Model
    (LICENSE-Qwen-Apache-2.0.txt), together with NOTICE.txt. Keep both with every copy of the Model you distribute.
 
 5. Ending
-   This licence ends automatically if you break it. Copies that your Product's players already have may still be used
+   This license ends automatically if you break it. Copies that your Product's players already have may still be used
    as part of your Product.
 
 6. No warranty
@@ -40,5 +41,6 @@ format, size or quantization (the "Model"). NPC MoTo is Castellan Software's plu
    your Product does with the Model's outputs.
 
 7. Everything else
-   This licence doesn't reduce any right you have to NPC MoTo itself under the store's licence you bought it under.
-   For uses this licence doesn't allow, ask Castellan Software.
+   This license doesn't reduce any right you have to the Package itself under the store's license you bought it under.
+   Where that store's license gives you more, that holds for the Model too.
+   For uses this license doesn't allow, ask Castellan Software.
